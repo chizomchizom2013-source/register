@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Registration form</h1>
+    </header>
+
+    <main>
+      <form action="#">
+        <section>
+          <label for="Name"> Full Name </label>
+          <input id="Name" type="text" placeholder="enter your Name" required />
+        </section>
+
+        <section>
+          <label for="Email">Email</label>
+          <input
+            type="email"
+            id="Email"
+            placeholder="enter your email"
+            required
+          />
+        </section>
+
+        <section>
+          <label for="phone"> Phone Number </label>
+          <input
+            type="tel"
+            id="phone"
+            placeholder="enter phone number"
+            required
+          />
+        </section>
+
+        <section>
+          <label for="dob"> Date Of Birth </label>
+          <input type="date" id="dob" required />
+        </section>
+
+        <section>
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="enter password"
+            required
+          />
+        </section>
+
+        <section>
+          <label for="confirm password"> confirm password </label>
+          <input
+            type="password"
+            id="cp"
+            placeholder="rewrite password"
+            required
+          />
+        </section>
+
+        <section>
+          <label for="g">Gender</label><br />
+          <label for="male">Male</label>
+          <input type="radio" name="Gender" id="male" value="male" />
+          <label for="female">female</label>
+          <input type="radio" name="Gender" id="female" value="female" />
+        </section>
+
+        <section>
+          <label for="cs"> course selection </label><br />
+          <label for="HTML"> HTML </label>
+          <input type="checkbox" name="cs" id="HTML" value="HTML" />
+          <label for="CSS"> CSS </label>
+          <input type="checkbox" name="cs" id="CSS" value="CSS" />
+          <label for="Javascript"> Javascript </label>
+          <input type="checkbox" name="cs" id="Javascript" value="Javascript" />
+        </section>
+
+        <section>
+          <label for="pi"> programming interest </label><br />
+          <select>
+            <option id="pi" value="CSS">CSS</option>
+            <option id="pi" value="HTML">HTML</option>
+            <option id="pi" value="Javascript">Javascript</option>
+          </select>
+        </section>
+
+        <section>
+          <label for="about yourself"> About yourself </label><br />
+          <textarea
+            name="yourself"
+            id="about yourself"
+            cols="10"
+            rows="2"
+          ></textarea>
+        </section>
+
+        <footer>
+          &copychisom2026 <br />
+          <button type="submit" class="s">submit</button>
+          <button type="reset" class="c">clear</button>
+        </footer>
+      </form>
+    </main>
+  </body>
+</html>
